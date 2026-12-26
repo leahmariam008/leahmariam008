@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**leahmariam008/leahmariam008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Leah! 👋
+ About Me
+-  First-year B.Tech Computer Science Engineering student, specializing in Software Engineering.
+-  Interested in software development, problem-solving, and building practical projects.
+-  Currently strengthening my programming and Data Structures & Algorithms (DSA) skills.
+-  Working towards becoming a skilled software developer and contributing to open-source projects.
 
-Here are some ideas to get you started:
+What I'm Currently Working On
+- Learning Data Structures and Algorithms.
+- Improving my problem-solving skills through coding.
+- Exploring software and Android development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+- C
+- Python (Beginner)
+
+
+
