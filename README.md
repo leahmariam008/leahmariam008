@@ -14,6 +14,7 @@ What I'm Currently Working On
 **Languages**
 - C
 - Python (Beginner)
+- Dart & Flutter
 
 
 
