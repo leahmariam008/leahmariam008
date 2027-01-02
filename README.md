@@ -15,6 +15,7 @@ What I'm Currently Working On
 - C
 - Python (Beginner)
 - Dart & Flutter
+- SQL
 
 
 
